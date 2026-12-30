@@ -1,0 +1,1 @@
+{"name":"strada-friends","version":"1.0.0","private":true,"type":"module","engines":{"node":">=20"},"scripts":{"build":"node --check server/rooms.js","start":"node server/rooms.js"}}
